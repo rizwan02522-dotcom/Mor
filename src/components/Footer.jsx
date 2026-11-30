@@ -63,13 +63,13 @@ const Footer = ({ currentPage }) => {
           <div className="footer-social-wrapper">
             <span className="footer-label">Follow Us</span>
             <div className="social-icons">
-              <a href="https://www.facebook.com/mis.phool.baloch.pk" target="_blank" rel="noopener noreferrer" className="social-icon glass" aria-label="Facebook">
+              <a href="https://www.facebook.com/MultiRecoverHairOil" target="_blank" rel="noopener noreferrer" className="social-icon glass" aria-label="Facebook">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
               </a>
-              <a href="#" className="social-icon glass" aria-label="Instagram">
+              <a href="https://www.instagram.com/mro_hair_oil/" className="social-icon glass" aria-label="Instagram">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
               </a>
-              <a href="https://www.tiktok.com/@multirecaveoil?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" className="social-icon glass" aria-label="TikTok">
+              <a href="https://www.tiktok.com/@multirecoverhairoil?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" className="social-icon glass" aria-label="TikTok">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
               </a>
             </div>
